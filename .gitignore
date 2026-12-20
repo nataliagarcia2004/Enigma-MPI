@@ -1,0 +1,7 @@
+enigma_seq
+caso[1-5]
+*.o
+*.exe
+*.out
+.vscode/
+salida_*.txt
